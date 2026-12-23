@@ -1,0 +1,26 @@
+NOTICE
+
+Kit de seguridad vSphere 7.0 (scg7-kit v1.7)
+
+Origen
+Este kit deriva de las herramientas oficiales de PowerCLI que acompanan la
+guia de seguridad de vSphere 8.0.3 (VMware vSphere Security Configuration
+Guide 8 - Tools, version 803-20240813-01):
+  audit-esxi-8.ps1, audit-vm-8.ps1, audit-vcenter-8.ps1,
+  remediate-esxi-8.ps1, remediate-vm-8.ps1, remediate-vcenter-8.ps1
+Copyright (C) 2024 Broadcom, Inc. All rights reserved.
+Licencia original: Apache License, Version 2.0 (ver LICENSE).
+
+Modificaciones
+Los scripts fueron adaptados a vSphere 7.0: los controles, valores y mensajes
+se ajustaron para usar unicamente los de la guia de seguridad de vSphere 7
+(VMware vSphere Security Configuration Guide 7, version 703-20250422-01).
+La estructura, los parametros y el comportamiento general se mantienen
+iguales a los de la version 8. Cada script lleva en su cabecera el aviso
+"MODIFIED VERSION: adapted for vSphere 7.0".
+
+Alcance
+Esta es una version adaptada y NO es un lanzamiento oficial de Broadcom ni
+cuenta con su soporte. Se distribuye "AS IS", sin garantias, segun los
+terminos de la licencia Apache 2.0. Probar primero en un laboratorio y
+hacer respaldo de la configuracion antes de remediar.

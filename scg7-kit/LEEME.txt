@@ -1,0 +1,17 @@
+Kit de seguridad vSphere 7.0 (guia SCG 703-20250422-01)
+Todos los archivos deben estar en la misma carpeta.
+
+1) Conectar:      .\connect.ps1 -vCenter vcenter.dominio -User administrator@vsphere.local
+2) Auditar todo:  .\audit-all-7.ps1 -OutputDirName C:\salida\auditoria
+3) Remediar (por objeto). Aplica los cambios al ejecutarse, igual que la version 8:
+     .\remediate-esxi-7.ps1    -Name esxi01.dominio -OutputFileName esxi01.txt -AcceptEULA
+     .\remediate-vm-7.ps1      -Name vm01           -OutputFileName vm01.txt -AcceptEULA
+     .\remediate-vcenter-7.ps1 -Name vcenter.dominio -OutputFileName vc.txt -AcceptEULA
+   Los cambios delicados son opcionales y solo se hacen si agregas su parametro (por ejemplo -EnableLockdownMode, -UpdateHardwareVersion, -TakeSnapshot).
+4) Volver a auditar para verificar.
+
+Guia completa en PDF: Guia-vSphere-7.0-herramientas-seguridad.pdf
+
+Estados del log: PASS, FAIL, REVIEW (revisar a mano), NA (no disponible), UPDATE (cambiado), ERROR.
+Version adaptada, no oficial de Broadcom. Probar primero en laboratorio.
+Origen y licencia: derivado de los scripts oficiales de la guia de seguridad de vSphere 8.0.3 (Apache 2.0), adaptado a los valores de la guia de vSphere 7. Ver NOTICE.txt y LICENSE-2.0.txt.

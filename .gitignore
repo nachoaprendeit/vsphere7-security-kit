@@ -1,0 +1,18 @@
+# Archivos generados al auditar o remediar
+salida/
+output/
+audit-output/
+*.log
+00-summary.csv
+
+# Credenciales y secretos
+*.cred
+*.clixml
+*.pfx
+*.pem
+*.key
+.env
+
+# Sistema
+.DS_Store
+Thumbs.db
